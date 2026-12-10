@@ -66,7 +66,7 @@
 
 Circle K is a global convenience store and fuel station chain operating more than 14,800 stores worldwide including 9,799 locations in North America and 2,697 in Europe across 48 U.S. states and over 30 countries. A subsidiary of Alimentation Couche-Tard, Circle K operates the Inner Circle Rewards loyalty program, the Easy Pay fuel payment system, an EV charging network, and the Circle K PRO Business Fleet Card.
 
-**Areas:** Retail · Convenience Stores · Fuel · Loyalty · EV Charging · Fleet
+**Areas:** Retail · Convenience Stores · Fuel · Loyalty · EV Charging · Fleet Management
 
 ## Circle K on APIs.io
 
@@ -88,7 +88,7 @@ Each property below is a page on APIs.io carrying the machine-readable artifact 
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [Circlek Domain Security](https://apis.io/security/circlek/circlek-domain-security/)
+- [Circle K Domain Security](https://apis.io/security/circlek/circlek-domain-security/)
 
 ## Where to find this API
 
@@ -96,10 +96,12 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 - [Website](https://www.circlek.com/)
 - [Blog](https://www.circlek.com/business/blog)
+- [Terms of service](https://www.circlek.com/terms-of-use)
+- [Privacy policy](https://www.circlek.com/privacy-policy)
 
 ## API Evangelist rating
 
-**Kin Score 10.6** — minimal · rubric 0.24.0 · scored 2026-10-17
+**Kin Score 10.7** — minimal · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
@@ -108,7 +110,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Contract governance | 0.0 |
 | Operational transparency | 0.0 |
 | Developer ergonomics | 21.4 |
-| Access clarity | 6.6 |
+| Access clarity | 10.6 |
 
 **Agent readiness 0.0** — human-only
 
@@ -133,8 +135,15 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | na |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 4.9** — Energy & Utilities
+**Regulatory alignment 0.0** — Energy & Utilities
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/circlek/](https://apis.io/providers/circlek/).
 
